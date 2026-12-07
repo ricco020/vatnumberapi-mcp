@@ -5,7 +5,7 @@ Hosted MCP server that lets an AI agent validate a VAT number before it issues a
 - **Endpoint:** `https://vatnumberapi.com/mcp`
 - **Transport:** Streamable HTTP (stateless)
 - **Official MCP Registry id:** `com.vatnumberapi/vat`
-- **Homepage and docs:** https://vatnumberapi.com/
+- **Homepage and docs:** [vatnumberapi.com](https://vatnumberapi.com/)
 
 This repository documents the hosted endpoint. There is nothing to install or run locally.
 
@@ -55,7 +55,7 @@ claude mcp add --transport http vatnumberapi https://vatnumberapi.com/mcp
 ## Limits and pricing
 
 - Free: 20 checks per day per IP, no sign-up.
-- Pro: 9 EUR/month, 5000 checks per month, key sent as `Authorization: Bearer <key>`. See https://vatnumberapi.com/
+- Pro: 9 EUR/month, 5000 checks per month, key sent as `Authorization: Bearer <key>`. See [VAT Number API pricing](https://vatnumberapi.com/#pricing).
 
 The same quota applies to the REST API (`https://vatnumberapi.com/openapi.json`) and to the MCP endpoint.
 
