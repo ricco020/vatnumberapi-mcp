@@ -89,6 +89,8 @@ curl -s -X POST https://vatnumberapi.com/mcp \
 
 When the free quota is used up, the tool does not fail at protocol level: it returns a result with `isError: true` and `{"error": "free_daily_limit", "limit": 20, "upgrade": "https://vatnumberapi.com/#pricing"}`, so the agent can tell the user why it stopped.
 
+When VIES itself fails (`MS_UNAVAILABLE`, `MS_MAX_CONCURRENT_REQ`, `INVALID_INPUT`, `TIMEOUT`), the tool returns `registry_status: "unavailable"` or a dated cached answer instead of a wrong `invalid`. Real responses for each code and the matching retry policy: [VIES API error codes and retry](https://vatnumberapi.com/vies-api-error-codes?ref=gh-mcp-readme).
+
 ## How this server was built and published
 
 Step by step guide (stateless Streamable HTTP handler, registry HTTP domain auth with ed25519, measured delays before directory listings): [Publishing a remote MCP server to the official registry](https://dev.to/ricco020/publishing-a-remote-mcp-server-to-the-official-registry-the-exact-steps-and-the-timings-i-measured-1h3n).
